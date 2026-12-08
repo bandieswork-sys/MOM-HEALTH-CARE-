@@ -1,0 +1,11 @@
+export const LEVELS = ["Independent", "Verbal", "Supervision", "Physical", "Unable", "Not Assessed"];
+export const SLEEPQ = ["Very Poor", "Poor", "Fair", "Good", "Very Good"];
+export const MEALS = ["All Eaten", "Partial", "Poor Appetite", "Swallowing Concern", "Not Assessed"];
+export const DOSE = ["Given", "Refused", "Missed", "Held by Clinician", "Uncertain"];
+export const REASONS = ["Asleep", "Refused", "Nausea or Swallowing Issue", "Clinician Instruction", "Unavailable", "Unknown"];
+export const TOD = ["Morning", "Afternoon", "Evening", "Night", "Flexible"];
+export const ASSIST = ["Independent", "Verbal", "Supervision", "Physical", "Not Completed"];
+export const CATS = ["Motor (Tremor/Stiffness/Freezing)", "Mobility & Fall", "Cognitive & Mood", "Sleep", "Toileting & Urinary", "Swallowing & Nutrition", "Pain", "Safety Incident", "General"];
+export const SEV = ["1 Mild", "2 Moderate", "3 Significant", "4 Severe", "5 Emergency"];
+export const SRC = ["Directly Observed", "Mother Reported", "Clinician Confirmed"];
+export const REL = ["Before Dose", "During Dose Window", "After Dose", "Unrelated", "Unknown"];

@@ -1,0 +1,5 @@
+{
+  "name": "Mother Care", "short_name": "Care", "start_url": "/", "display": "standalone",
+  "background_color": "#F1F4F6", "theme_color": "#0F5C63",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
